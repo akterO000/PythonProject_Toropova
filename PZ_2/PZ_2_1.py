@@ -9,4 +9,4 @@ while True:
             print(N % 60)
             break
     except ValueError:
-        print("Введите правильное число")
+        print("Введите правильное  число")
