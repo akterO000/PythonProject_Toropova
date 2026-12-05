@@ -1,5 +1,10 @@
 N = int(input("N: "))
 
+while type(N) != int:
+    try: N = int(N)
+    except ValueError:
+        print("Ошибка в значении N"); N = input("N: ")
+        
 if N <= 1:
     print("Ошибка")
 else:
