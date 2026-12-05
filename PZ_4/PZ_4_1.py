@@ -1,5 +1,14 @@
-A = int(input("A: "))
-B = int(input("B: "))
+A, B = input("A: "), input("B: ")
+
+while type(A) != int:
+    try: A = int(A)
+    except ValueError:
+        print("Ошибка в значении A"); A = input("A: ")
+
+while type(B) != int:
+    try: B = int(B)
+    except ValueError:
+        print("Ошибка в значении B"); B = input("B: ")
 
 if A >= B:
     print("Ошибка, A больше B")
